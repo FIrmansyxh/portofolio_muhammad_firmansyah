@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="description" content="Project Case Study — Muhammad Firmansyah, Product Manager & AI Product Builder." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Project Case Study | Muhammad Firmansyah" />
+  <meta property="og:description" content="Detailed product overview, challenge, result, key statistics, technologies, and gallery." />
+  <meta property="og:image" content="assets/profile.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>Project Detail | Muhammad Firmansyah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/project.css" />
+</head>
+
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-nav">
+    <a href="index.html#hero" class="nav-brand">
+      <span class="brand-mark">MF</span>
+      <span>Muhammad Firmansyah</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html#about"><span class="nav-idx">01</span> About</a>
+      <a href="index.html#experience"><span class="nav-idx">02</span> Experience</a>
+      <a href="index.html#projects" class="active"><span class="nav-idx">03</span> Projects</a>
+      <a href="index.html#process"><span class="nav-idx">04</span> Process</a>
+      <a href="index.html#toolkit"><span class="nav-idx">05</span> Toolkit</a>
+      <a href="index.html#credentials"><span class="nav-idx">06</span> Credentials</a>
+      <a href="index.html#faq"><span class="nav-idx">07</span> FAQ</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="index.html#contact" class="nav-cta">Contact</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="index.html#about"><span>01</span> About</a>
+    <a href="index.html#experience"><span>02</span> Experience</a>
+    <a href="index.html#projects"><span>03</span> Projects</a>
+    <a href="index.html#process"><span>04</span> Process</a>
+    <a href="index.html#toolkit"><span>05</span> Toolkit</a>
+    <a href="index.html#credentials"><span>06</span> Credentials</a>
+    <a href="index.html#faq"><span>07</span> FAQ</a>
+    <a href="index.html#contact"><span>08</span> Contact</a>
+  </div>
+
+  <main id="caseRoot" class="case-main"></main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html#hero" class="nav-brand">
+          <span class="brand-mark">MF</span>
+          <span>Muhammad Firmansyah</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="index.html#about">About</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#process">Process</a>
+          <a href="index.html#toolkit">Toolkit</a>
+          <a href="index.html#credentials">Credentials</a>
+          <a href="assets/CV-Muhammad-Firmansyah.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+          <a href="https://github.com/FIrmansyxh" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/muhammadfirmansyh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <div class="footer-copy">© 2026 Muhammad Firmansyah · Pamekasan, Indonesia</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview" aria-hidden="true">
+    <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Close preview">&#10005;</button>
+    <button type="button" class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8592;</button>
+    <button type="button" class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Next image">&#8594;</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightboxImg" alt="" decoding="async" />
+      <figcaption class="lightbox-caption">
+        <span id="lightboxCaption"></span>
+        <span class="lightbox-count" id="lightboxCount"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/project-detail.js"></script>
+</body>
+
+</html>
