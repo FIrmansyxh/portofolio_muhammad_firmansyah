@@ -1,4 +1,4 @@
-/* Single source of truth for all 13 portfolio projects.
+/* Single source of truth for all 14 portfolio projects.
  * Powers both the project cards on index.html and the Case Study view on project.html.
  */
 window.PORTFOLIO_PROJECTS = [
@@ -180,8 +180,101 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
+    "id": "ai-personalized-learning",
+    "num": "04",
+    "cats": "ai",
+    "category": "AI Platform, Vascomm",
+    "status": "Internal IP · Vascomm",
+    "title": "AI-Powered Personalized Learning Platform",
+    "role": "Product Manager",
+    "timeline": "2025, Vascomm",
+    "cover": "assets/projects/confidential.webp",
+    "coverAlt": "Confidential product preview",
+    "summary": "Designed and developed an AI-based learning platform (STB) with adaptive learning paths based on students' interests, talents, and learning styles, integrated with PKN values, education & healthcare career paths, and a \"Generative AI for Educators\" training program.",
+    "cardImpact": [
+      "AI accuracy ≥75%, 20+ PKN modules & 4 user roles",
+      "20 institutions target & 85% AI training satisfaction"
+    ],
+    "chips": [
+      "PRD",
+      "AI/ML",
+      "Figma",
+      "User Research",
+      "Gamification",
+      "Notion"
+    ],
+    "links": [],
+    "nda": {
+      "tag": "Private",
+      "text": "Vascomm internal product; product interface and repository are confidential."
+    },
+    "overview": [
+      "AI-based SaaS Learning Platform (STB) at PT Vascomm Solusi Teknologi delivering adaptive learning paths tailored to students' interests, talents, and learning styles, while integrating PKN values and career paths in education and healthcare.",
+      "Complemented by a \"Generative AI for Educators\" training curriculum (covering Module 1: Dasar-dasar AI dan Generative AI and practical classroom AI tools) and designed across four core user roles — Admin, School, Teacher, and Student — grounded in UX research with 100+ educators and students."
+    ],
+    "challenge": [
+      "Conventional learning remains impersonal, making it difficult for students to find suited materials, for teachers to analyze progress, and for curricula to connect study with real career paths in education and healthcare.",
+      "Translated 100+ user interviews into user stories, user flows, wireframes, and a Notion PRD with Q1 2025 OKRs—while benchmarking against Ruangguru, Zenius, Duolingo, and Khan Academy and mitigating risks around data privacy (end-to-end encryption), initial AI accuracy, free school pilots, and teacher AI literacy."
+    ],
+    "result": [
+      "Shipped the end-to-end PRD, competitor feature matrix, risk & mitigation plan, adaptive learning prototypes across 4 roles, and educator AI training curriculum—achieving 100% core functionality readiness through UAT prior to go-to-market.",
+      "Built to achieve ≥75% AI recommendation accuracy, adoption across 20 educational institutions, 85% educator AI training satisfaction, and integration of 20+ PKN modules."
+    ],
+    "keyStats": [
+      {
+        "value": "≥ 75% Target",
+        "label": "AI recommendation accuracy"
+      },
+      {
+        "value": "20 Institutions",
+        "label": "Targeted institutional adoption"
+      },
+      {
+        "value": "85% Target",
+        "label": "Educator AI training satisfaction"
+      },
+      {
+        "value": "20+ Modules",
+        "label": "Integrated PKN & career-path modules"
+      }
+    ],
+    "technologies": [
+      {
+        "group": "PRODUCT & RESEARCH",
+        "items": [
+          "PRD",
+          "User Research",
+          "Figma",
+          "Notion",
+          "ClickUp"
+        ]
+      },
+      {
+        "group": "AI & EXPERIENCE",
+        "items": [
+          "AI/ML",
+          "Gamification"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "title": "Confidential Product Preview",
+        "caption": "Vascomm internal product. Interface details are withheld from this portfolio.",
+        "image": "assets/projects/confidential.webp"
+      }
+    ],
+    "overviewPoints": [
+      "Adaptive learning paths were designed around students’ interests, talents, and learning styles, with PKN content and education and healthcare career paths.",
+      "The product scope defines four roles: Admin, School, Teacher, and Student; discovery included research with 100+ educators and students.",
+      "The companion “Generative AI for Educators” curriculum includes AI and Generative AI fundamentals and practical classroom AI tools.",
+      "The recorded delivery includes a PRD, competitor feature matrix, risk plan, and prototypes across four roles; UAT reached 100% core functionality readiness before go-to-market.",
+      "Targets are labeled as targets: at least 75% recommendation accuracy, adoption across 20 institutions, and 85% educator training satisfaction; the curriculum includes 20+ PKN modules."
+    ]
+  },
+  {
     id: 'ai-chatbot-rag',
-    num: '04',
+    num: '05',
     cats: 'ai',
     category: 'AI Product, Vascomm',
     status: 'B2B SaaS, Sitamoto.ai',
@@ -233,7 +326,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ai-screening-cv',
-    num: '05',
+    num: '06',
     cats: 'ai',
     category: 'HR Tech, Vascomm',
     status: 'Confidential HR Build',
@@ -285,7 +378,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ai-enrichment',
-    num: '06',
+    num: '07',
     cats: 'ai growth',
     category: 'Sales Tech, Vascomm',
     status: 'Internal Automation',
@@ -336,7 +429,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-bootcamp-v2',
-    num: '07',
+    num: '08',
     cats: 'erp growth',
     category: 'Landing Page, Eduwork',
     status: 'Shipped, 4-Week Sprint',
@@ -389,7 +482,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-header-menu',
-    num: '08',
+    num: '09',
     cats: 'growth',
     category: 'Product Design, Eduwork',
     status: 'UX & IA Redesign',
@@ -440,7 +533,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-investor-pitch-deck',
-    num: '09',
+    num: '10',
     cats: 'growth',
     category: 'Business Strategy, Eduwork',
     status: 'Fundraising, NDA',
@@ -492,7 +585,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-login-ux',
-    num: '10',
+    num: '11',
     cats: 'growth',
     category: 'Product Design, Vidio',
     status: 'Research & UX Strategy',
@@ -543,7 +636,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-express-bottomsheets',
-    num: '11',
+    num: '12',
     cats: 'growth',
     category: 'CRM, Vidio',
     status: 'Production, Live Events',
@@ -596,7 +689,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-promotional-banner',
-    num: '12',
+    num: '13',
     cats: 'growth',
     category: 'Product Banner, Vidio',
     status: 'Campaign Assets',
@@ -649,7 +742,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bangkit-cloud-capstone',
-    num: '13',
+    num: '14',
     cats: 'erp',
     category: 'Cloud, Bangkit Academy',
     status: 'Distinction, 94.35/100',
