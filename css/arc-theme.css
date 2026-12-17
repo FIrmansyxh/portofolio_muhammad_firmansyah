@@ -278,6 +278,8 @@ header.site-nav {
 
 .hero-status {
   flex-wrap: nowrap;
+  width: max-content;
+  max-width: calc(100vw - 84px);
   gap: 8px;
   font-size: 0.64rem;
   letter-spacing: 0.09em;
