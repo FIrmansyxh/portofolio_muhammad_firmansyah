@@ -91,6 +91,13 @@ window.PORTFOLIO_PROJECTS = [
     overview: [
       'At intake, staff find a bale by barcode or purchase coupon, record its weight and check the tare deduction. The cashier then uses the purchase coupon to track payment. The same system covers stock, sample shipments and regular deliveries.'
     ],
+    overviewPoints: [
+      'Intake and weighing: find a bale by barcode or purchase coupon, record gross weight, and calculate net weight after tare.',
+      'Cashier workflow: use the purchase coupon to review payment status and total net tonnage.',
+      'Operational scope: tobacco sorting, stock management, weighing, cashiering, and sample and regular shipment flows.',
+      'Built with one full-stack developer for warehouse staff, with 10+ modules, six access roles, and offline-capable synchronization.',
+      'The delivered system includes analytics dashboards and Excel exports.'
+    ],
     challenge: [
       'Translating complex real-world warehouse workflows across tobacco sorting, weighing, cashiering, and dual shipment flows (sample & regular) into 10+ structured modules with 6 RBAC user roles and offline-capable synchronization resilient to field connectivity conditions.'
     ],
@@ -140,6 +147,13 @@ window.PORTFOLIO_PROJECTS = [
     overview: [
       'Internal AI adoption and literacy tracking platform at PT Vascomm Solusi Teknologi, supporting the company-wide AI literacy training program. Employees log self-study and company-run trainings along with time saved, while admins monitor division adoption trends, reporting compliance, and a shared AI knowledge base (go-live planned for December 2026).'
     ],
+    overviewPoints: [
+      'Employees log self-study and company-run AI training, including reported time saved.',
+      'Admin views track adoption trends and reporting compliance by division.',
+      'A shared internal AI knowledge base brings prompts and learning material into the same product.',
+      'The project lists three access levels: Employee, Admin, and Super Admin.',
+      'December 2026 is the planned internal go-live date recorded for this project.'
+    ],
     challenge: [
       'Turning company-wide AI training into measurable division-level adoption—tracking tools used, implementation rates, and actual time saved—while keeping employee reporting frictionless through Google Sheets API integration and 3 access tiers (Employee, Admin, Super Admin).'
     ],
@@ -184,6 +198,13 @@ window.PORTFOLIO_PROJECTS = [
     nda: { tag: 'Private', text: 'Client deployment — code owned by Vascomm.' },
     overview: [
       'B2B SaaS RAG-based AI Knowledge Agent (Sitamoto.ai) answering 24/7 from company knowledge bases across WhatsApp, website, and CRM channels, complete with custom department personas and automatic escalation to human agents.'
+    ],
+    overviewPoints: [
+      'Uses retrieval-augmented generation (RAG) to answer from a company knowledge base.',
+      'The listed channels are WhatsApp, a website widget, and CRM.',
+      'Department-specific personas tailor agent configuration to different business teams.',
+      'Conversations can be escalated to human agents; response performance analytics are also included.',
+      'The project description records UU PDP compliance as a product requirement.'
     ],
     challenge: [
       'Translating multi-department business requirements into clear PRDs and PoC evaluations while supporting distinct personas per division, smooth human-agent escalation, and strict compliance with Indonesia\'s personal data privacy law (UU PDP).'
@@ -230,6 +251,13 @@ window.PORTFOLIO_PROJECTS = [
     overview: [
       'Automated HR Tech CV screening and ranking system built at PT Vascomm Solusi Teknologi to evaluate applicants against configurable job criteria, generating scoring breakdowns, red flag alerts, and shortlist exports.'
     ],
+    overviewPoints: [
+      'HR teams configure job criteria used to screen and rank applicant CVs.',
+      'The output includes a scoring breakdown and red-flag alerts to support review.',
+      'Ranked candidates can be exported as a shortlist, with ATS workflow compatibility listed in the project scope.',
+      'Recorded performance: up to 500 CVs processed in under five minutes and approximately 80% less screening time.',
+      'The project is marked confidential; the portfolio notes that a live demonstration is available on request.'
+    ],
     challenge: [
       'Handling inconsistent CV layouts at high volume while giving HR teams transparent scoring rationales, configurable weighting, and reliable red flag detection compatible with ATS workflows.'
     ],
@@ -274,6 +302,12 @@ window.PORTFOLIO_PROJECTS = [
     nda: { tag: 'Private', text: 'Vascomm internal, no public code.' },
     overview: [
       'Sales Tech AI module at PT Vascomm Solusi Teknologi that auto-generates personalized first-touch emails and messages for each incoming lead using name, company, industry, and role, integrated with HubSpot, Gmail, WhatsApp Business API, and Google Sheets.'
+    ],
+    overviewPoints: [
+      'Generates a personalized first-touch email or message using lead name, company, industry, and role.',
+      'The recorded integrations are HubSpot, Gmail, WhatsApp Business API, and Google Sheets.',
+      'The project outcome lists a 2–3× increase in email open rate as its reported result.',
+      'This is an internal Vascomm product; its source code is not public.'
     ],
     challenge: [
       'Scaling personalized first-touch outreach across multiple sales channels without sounding generic, while aligning PoC validation, UAT readiness, and cross-platform CRM data synchronization.'
@@ -321,6 +355,13 @@ window.PORTFOLIO_PROJECTS = [
       'End-to-end delivery of Eduwork.id\'s Bootcamp V2 Landing Page to address low participation and fragmented program information. Presents a complete overview including live class previews, tiered pricing (Private Mentoring 8–12 JT, Bootcamp 200–500rb, Free Webinar), 12–24 sessions, 20–50 students per cohort, 600+ alumni, and 500+ hiring partners (Tokopedia, Bizzy, Akulaku, Alodokter, Gojek).',
       'Structured around a clear 4-stage learning journey (Week 1–5 live class, Week 6 portfolio building, Magang/Contributor, and job-ready Add-on), paired with an interactive FAQ and registration flow.'
     ],
+    overviewPoints: [
+      'Combines live-class previews, program information, pricing, FAQs, and registration in one landing page.',
+      'Listed offers: Private Mentoring at Rp 8–12 million, Bootcamp at Rp 200,000–500,000, and a free webinar.',
+      'The four-stage journey covers live classes in weeks 1–5, portfolio building in week 6, internship/contributor experience, and a job-ready add-on.',
+      'Published program figures include 12–24 sessions, 20–50 students per cohort, 600+ alumni, and 500+ hiring partners.',
+      'Listed partner examples are Tokopedia, Bizzy, Akulaku, Alodokter, and Gojek.'
+    ],
     challenge: [
       'Eduwork previously struggled to communicate bootcamp value clearly, leading to lower participation and inconsistent user experiences. Needed to coordinate 4 cross-functional divisions (Web Dev, UI/UX, QA, and Design) under a tight 4-week remote sprint through research on design, copy, and features.'
     ],
@@ -365,6 +406,12 @@ window.PORTFOLIO_PROJECTS = [
     nda: { tag: 'Private', text: 'Internal repo; Figma file on request.' },
     overview: [
       'Website header navigation and information architecture redesign at PT Eduwork.id, organizing entry points into three structured pillars: Learning (Exclusive Member, Private Class, Webinar, Bootcamp, 1on1 Consultation, Video Course + mentor selection), Community (Feed, Event Calendar, Coeduspace, Mentor List, Contributor List, Hiring Partner List), and Opportunities.'
+    ],
+    overviewPoints: [
+      'Reorganized the header into three top-level areas: Learning, Community, and Opportunities.',
+      'Learning groups Exclusive Member, Private Class, Webinar, Bootcamp, 1-on-1 Consultation, and Video Course with mentor selection.',
+      'Community groups Feed, Event Calendar, Coeduspace, Mentor List, Contributor List, and Hiring Partner List.',
+      'Project materials include Whimsical sitemap work, Figma menu explorations, and ClickUp task tracking.'
     ],
     challenge: [
       'The previous Eduwork header was difficult to navigate, hindered community engagement, and left career and internship opportunities unstructured—requiring copy, design, and IA research mapped through Whimsical mind maps, Figma hero/dropdown variants, and ClickUp sprint tracking.'
@@ -411,6 +458,13 @@ window.PORTFOLIO_PROJECTS = [
     overview: [
       'Comprehensive investor pitch deck developed at PT Eduwork.id to present the company\'s business plan, services, products, capital allocation, and multi-sided ecosystem connecting Students, Mentors, and Hiring Companies.'
     ],
+    overviewPoints: [
+      'Presents Eduwork’s business plan and its ecosystem of Students, Mentors, and Hiring Companies.',
+      'The fundraising ask shown is US$2 million; the listed allocation is 55.2% product development, 29.6% marketing, and 15.2% operations.',
+      'The revenue model documents a Rp 100,000 monthly student subscription and a 40%/60% mentor–platform revenue split.',
+      'Other listed streams include Private Mentoring, Bootcamp, Video Course, 1-on-1 Consultation, Outsource, Headhunter, and Enterprise Services.',
+      'The deck is under NDA and is available to present live.'
+    ],
     challenge: [
       'Prospective investors came from diverse companies and backgrounds, requiring clear data storytelling, accessible financial terminology, and multi-segment EdTech revenue modeling—while coordinating PM, UI/UX, and Graphic Design contributors in ClickUp under NDA.'
     ],
@@ -455,6 +509,12 @@ window.PORTFOLIO_PROJECTS = [
     nda: { tag: 'Private', text: 'Vidio internal — design files on request.' },
     overview: [
       'Data-driven login UX research and optimization initiative at PT Vidio Dot Com, benchmarking cross-platform authentication challenges to increase login completion.'
+    ],
+    overviewPoints: [
+      'Benchmarked authentication flows across platforms to identify login friction.',
+      'Translated findings into data-driven UX hypotheses and proposed interface variants for A/B testing.',
+      'The +17% login success-rate figure is a target in the project record, not a reported measured result.',
+      'Research and design materials are internal to Vidio and available on request.'
     ],
     challenge: [
       'Identifying user friction across high-traffic OTT login flows and translating cross-platform benchmarks into clear, testable UX hypotheses.'
@@ -502,6 +562,13 @@ window.PORTFOLIO_PROJECTS = [
       'Lifecycle/CRM in-app bottomsheets built with HTML, CSS, and JavaScript via MoEngage for Vidio Express: (1) Blocker Device for incompatible platforms, (2) Blocker Package for early-access episodes like Pertaruhan The Series 2 (Rp 5,000/episode), (3) Vidio Express Offers for Merajut Dendam (Rp 5,000 for Platinum/Diamond subscribers), and (4) Introduction of Vidio Express onboarding guide.',
       'Also implemented additional MoEngage in-app experiences including Diamond (Rp 59,000) vs. Platinum (Rp 39,000) package comparison cards, an Inbox migration tooltip ("Notifikasi kini menjadi Inbox"), a dual Big Match sports upgrade modal, and a live countdown flash-discount sheet (Platinum 30 Days at Rp 10,000).'
     ],
+    overviewPoints: [
+      'Built in-app experiences for MoEngage using HTML, CSS, and JavaScript.',
+      'Vidio Express flows include a device compatibility blocker, a package blocker for early-access episodes, an offer for Merajut Dendam, and a two-step onboarding guide.',
+      'The listed early-access and offer prices are Rp 5,000 per episode and Rp 5,000 for Platinum/Diamond subscribers.',
+      'Additional work includes Diamond vs. Platinum comparison cards (Rp 59,000 vs. Rp 39,000), an Inbox migration tooltip, a Big Match upgrade modal, and a 30-day Platinum countdown offer at Rp 10,000.',
+      'The recorded project result reports a 40% increase in user participation for high-traffic events and 100% on-time campaign delivery.'
+    ],
     challenge: [
       'Developing lightweight, cross-device responsive HTML/CSS/JS templates inside MoEngage while enforcing device/subscription gating rules and coordinating with cross-functional "Super Teams" for high-traffic sports events (WC-U17 & BRI Liga 1).'
     ],
@@ -548,6 +615,13 @@ window.PORTFOLIO_PROJECTS = [
       'Promotional banner suite designed at PT Vidio Dot Com for flagship sports and entertainment campaigns, deployed as in-app notifications and subscription upgrade prompts:',
       'Included the EPL In-App Big Match Banner (Arsenal vs. Manchester United, Sunday 3 Sept 2023) for Premier League upgrades, the BRI Liga 1 Super Big Match Banner (Persija Jakarta vs. Persib Bandung, Saturday 2 Sept 2023) for Platinum upgrades, and the Vidio Original Series Banner (Virgin Mom 2) promoting Platinum subscriptions.'
     ],
+    overviewPoints: [
+      'Designed in-app campaign banners for sports events and an original series, each tied to a subscription upgrade prompt.',
+      'The EPL Big Match creative promoted Premier League upgrades for Arsenal vs. Manchester United (3 September 2023).',
+      'The BRI Liga 1 Super Big Match creative promoted Platinum for Persija Jakarta vs. Persib Bandung (2 September 2023).',
+      'A separate Virgin Mom 2 creative promoted Vidio Platinum.',
+      'The portfolio describes these assets as deployed in Vidio in-app notification/modal flows.'
+    ],
     challenge: [
       'Balancing strong visual clarity, matchday urgency, and clear Platinum/Premier League upgrade CTAs across tight weekly sports schedules and multi-placement mobile formats.'
     ],
@@ -592,6 +666,13 @@ window.PORTFOLIO_PROJECTS = [
     nda: { tag: 'On request', text: 'Capstone repo available on request.' },
     overview: [
       'Product-based Cloud Computing Capstone Project completed during Bangkit Academy 2023 Batch 1, applying Google Cloud infrastructure and automation alongside cross-disciplinary team members.'
+    ],
+    overviewPoints: [
+      'Completed as a product-based Cloud Computing capstone in Bangkit Academy 2023 Batch 1.',
+      'The project record lists Google Cloud infrastructure and Ansible-based automation among the work and technologies.',
+      'The portfolio records a final score of 94.35/100 and graduation with Distinction.',
+      'Recorded recognitions: Top 50 in the Pitch Your Capstone Project Challenge, Top 68 in the Product-Based Capstone category, and Top 5 in the Time Management Challenge.',
+      'The capstone repository is available on request.'
     ],
     challenge: [
       'Designing and automating reliable cloud services within cohort deadlines while integrating with multidisciplinary product tracks and preparing a competitive capstone pitch.'
