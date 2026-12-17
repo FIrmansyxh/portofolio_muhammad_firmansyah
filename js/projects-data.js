@@ -188,8 +188,8 @@ window.PORTFOLIO_PROJECTS = [
     title: 'AI Chatbot RAG',
     role: 'Product Manager',
     timeline: '2025, Vascomm',
-    cover: 'assets/projects/knowledge-base.webp',
-    coverAlt: 'AI Chatbot RAG',
+    cover: 'assets/projects/confidential.webp',
+    coverAlt: 'Confidential product preview',
     summary: 'RAG-based chatbot that answers based on company knowledge base — active 24/7. Supports multi-channel (WhatsApp, website, CRM), custom personas per department, and automatic escalation to human agents.',
     cardImpact: [
       'Analytics dashboard for response performance',
@@ -225,7 +225,7 @@ window.PORTFOLIO_PROJECTS = [
       { group: 'INTEGRATION & MODEL', items: ['WhatsApp API', 'B2B SaaS'] }
     ],
     gallery: [
-      { title: 'Knowledge Base & RAG Console', caption: 'Knowledge base management interface and AI Knowledge Agent configuration.', image: 'assets/projects/knowledge-base.webp' },
+      { title: 'Confidential Product Preview', caption: 'Company-owned Vascomm / Sitamoto product. Interface details are withheld from this portfolio.', image: 'assets/projects/confidential.webp' },
       { title: 'Multi-Channel Conversation', caption: '[Gallery Slot 02] — Upload a screenshot of WhatsApp/web conversations & human-agent escalation if desired.', image: null },
       { title: 'Department Persona Settings', caption: '[Gallery Slot 03] — Upload a screenshot of custom persona configuration per department if desired.', image: null },
       { title: 'Response Analytics Dashboard', caption: '[Gallery Slot 04] — Upload a screenshot of chatbot response performance analytics if desired.', image: null }
@@ -292,8 +292,8 @@ window.PORTFOLIO_PROJECTS = [
     title: 'AI Enrichment',
     role: 'Product Manager',
     timeline: '2025, Vascomm',
-    cover: 'assets/projects/ai-enrichment.webp',
-    coverAlt: 'AI Enrichment',
+    cover: 'assets/projects/confidential.webp',
+    coverAlt: 'Confidential product preview',
     summary: 'AI module that auto-generates personalized first-touch emails/messages for each new lead based on name, company, industry, and role. Integrates with HubSpot, Gmail, WhatsApp Business API, and Google Sheets.',
     cardImpact: [
       '2–3x increase in email open rate',
@@ -328,7 +328,7 @@ window.PORTFOLIO_PROJECTS = [
       { group: 'PRODUCT DOMAIN', items: ['CRM', 'Lead Gen'] }
     ],
     gallery: [
-      { title: 'AI Enrichment Workspace', caption: 'AI Enrichment module view for automated personalized prospect outreach.', image: 'assets/projects/ai-enrichment.webp' },
+      { title: 'Confidential Product Preview', caption: 'Company-owned Vascomm product. Interface details are withheld from this portfolio.', image: 'assets/projects/confidential.webp' },
       { title: 'Lead Context Mapping', caption: '[Gallery Slot 02] — Upload a screenshot of prospect profile enrichment if desired.', image: null },
       { title: 'HubSpot & Sheets Sync', caption: '[Gallery Slot 03] — Upload a screenshot of CRM and Google Sheets sync flow if desired.', image: null },
       { title: 'Outreach Performance', caption: '[Gallery Slot 04] — Upload a screenshot of open rate and response metrics if desired.', image: null }
