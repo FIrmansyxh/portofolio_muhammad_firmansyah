@@ -172,9 +172,11 @@ window.PORTFOLIO_PROJECTS = [
     ],
     gallery: [
       { title: 'Adoption Analytics Dashboard', caption: 'Visualization of AI adoption trends, hours saved, and reporting compliance per division.', image: 'assets/projects/ai-learning-tracker.webp' },
-      { title: 'Employee Learning Log', caption: '[Gallery Slot 02] — Upload a screenshot of the learning log & time-saved entry form if desired.', image: null },
-      { title: 'Division Compliance Matrix', caption: '[Gallery Slot 03] — Upload a screenshot of the admin panel & division compliance matrix if desired.', image: null },
-      { title: 'Shared AI Knowledge Base', caption: '[Gallery Slot 04] — Upload a screenshot of the shared AI guides & prompt repository if desired.', image: null }
+      { title: 'AI Articles & Guides', caption: 'Knowledge-base page with article search, category filtering, and written AI guides for employees.', image: 'assets/projects/ai-learning-knowledge-base.png' },
+      { title: 'AI Learning Reports', caption: 'Admin report list with employee learning activity, AI tools, implementation status, and reported time saved.', image: 'assets/projects/ai-learning-reports.png' },
+      { title: 'Employee Management', caption: 'Admin view for employee accounts, divisions, roles, account status, and password-reset requests.', image: 'assets/projects/ai-learning-employees.png' },
+      { title: 'Submit a Learning Report', caption: 'Employee form for recording an AI learning activity, tool, application status, and estimated time saved.', image: 'assets/projects/ai-learning-report-form.png' },
+      { title: 'Portal Login', caption: 'Sign-in and account-registration screen for the employee and administrator portal.', image: 'assets/projects/ai-learning-login.png' }
     ]
   },
   {

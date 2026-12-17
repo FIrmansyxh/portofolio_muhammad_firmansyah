@@ -107,37 +107,23 @@
     </div>
   `).join('');
 
-  const coverPosStyle = project.coverPosition ? ` style="object-position: ${esc(project.coverPosition)}"` : '';
+  const galleryItems = (project.gallery || []).filter(item => item.image);
+  if (project.cover && !galleryItems.some(item => item.image === project.cover)) {
+    galleryItems.unshift({ title: project.title, caption: '', image: project.cover });
+  }
 
-  const galleryHtml = (project.gallery || []).filter(item => item.image && item.image !== project.cover).map((item, idx) => `
+  const galleryHtml = galleryItems.map(item => `
     <figure class="gallery-card">
       <div class="gallery-media">
-        ${item.image
-          ? `<img src="${esc(item.image)}" alt="${esc(item.title)}" data-lb-title="${esc(item.title)}" decoding="async" />`
-          : `<div class="gallery-slot-empty">
-               <span class="slot-badge">Gallery Slot 0${idx + 1}</span>
-               <span class="slot-hint">Ready for additional screenshots or mockups</span>
-             </div>`
-        }
+        <img src="${esc(item.image)}" alt="${esc(item.title)}" data-lb-title="${esc(item.title)}" decoding="async" />
       </div>
       <figcaption class="gallery-caption-box">
         <div class="gallery-caption-title">${esc(item.title)}</div>
-        <p class="gallery-caption-desc">${esc(item.caption.replace(/^\[Gallery Slot \d+\] — /, ''))}</p>
+        ${item.caption ? `<p class="gallery-caption-desc">${esc(item.caption.replace(/^\[Gallery Slot \d+\] — /, ''))}</p>` : ''}
+        ${item.image === project.cover && project.coverNotes ? `<ol class="gallery-workflow-notes">${project.coverNotes.map(note => `<li>${esc(note)}</li>`).join('')}</ol>` : ''}
       </figcaption>
     </figure>
   `).join('');
-
-  const coverGalleryHtml = `
-    <figure class="case-visual gallery-main-preview">
-      <div class="cover-frame">
-        <img src="${esc(project.cover)}" alt="${esc(project.coverAlt || project.title)}"${coverPosStyle} data-lb-title="${esc(project.title)}" decoding="async" />
-        <span class="cover-zoom-hint">⤢ Click to inspect</span>
-      </div>
-      ${project.coverNotes ? `<figcaption class="workflow-notes"><ol>
-        ${project.coverNotes.map(note => `<li>${esc(note)}</li>`).join('')}
-      </ol></figcaption>` : ''}
-    </figure>
-  `;
 
   const otherProjects = [];
   for (let offset = 1; offset <= 3 && offset < projects.length; offset++) {
@@ -225,7 +211,6 @@
     <section class="detail-band" id="gallery">
       <div class="container">
         <div class="band-eyebrow">GALLERY</div>
-        ${coverGalleryHtml}
         ${galleryHtml ? `<div class="gallery-grid">${galleryHtml}</div>` : ''}
       </div>
     </section>
