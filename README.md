@@ -90,3 +90,6 @@ Repository ini terhubung ke `origin/main`:
 - **Remote:** `https://github.com/FIrmansyxh/portofolio_muhammad_firmansyah`
 
 Setiap perubahan yang di-commit dan di-push ke branch `main` akan langsung dipublikasikan oleh GitHub Pages tanpa proses build tambahan.
+
+### Halaman pratinjau proyek
+Setelah mengubah `project.html` atau data proyek, jalankan `node scripts/generate-project-pages.cjs` dan sertakan halaman hasil di `projects/` saat deploy. Halaman ini menyediakan metadata unik untuk pratinjau sosial; tautan `project.html?id=...` yang lama tetap dapat digunakan. URL publik di skrip mengikuti alamat GitHub Pages bawaan dan perlu disesuaikan jika domain berubah.

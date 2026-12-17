@@ -1,4 +1,4 @@
-/* Single source of truth for all 14 portfolio projects.
+/* Single source of truth for all 13 portfolio projects.
  * Powers both the project cards on index.html and the Case Study view on project.html.
  */
 window.PORTFOLIO_PROJECTS = [
@@ -6,18 +6,20 @@ window.PORTFOLIO_PROJECTS = [
     id: 'ielts-learning-platform',
     num: '01',
     cats: 'ai erp',
-    category: 'Self-Initiated · End-to-End Build',
+    category: 'Self-Initiated, End-to-End Build',
     status: 'Personal Project',
     title: 'IELTS Learning Platform',
     role: 'System Analyst & Prompter',
-    timeline: '2026 · Personal Project',
+    timeline: '2026, Personal Project',
+    cardImage: 'assets/projects/ielts-writing-eval.webp',
+    cardImageAlt: 'IELTS writing evaluation with rubric feedback',
     cover: 'assets/projects/ielts-platform.webp',
     coverPosition: 'left top',
     coverAlt: 'IELTS Learning Platform',
     summary: 'Self-initiated end-to-end build to sharpen AI-assisted, spec-driven product delivery. A Bahasa Indonesia learning platform from A1 to C1 with a 4-tier curriculum, gated progression, Skip Test, 7 question types, and local AI Writing grading.',
     cardImpact: [
-      '4-tier curriculum with gated progression and band estimate',
-      '25 written specifications, runs 100% locally at zero cost'
+      'Wrote 25 specifications for a four-tier learning platform with local AI writing assessment.',
+      'Runs locally at zero operating cost'
     ],
     chips: ['Next.js', 'TypeScript', 'SQLite', 'Spec-Driven', 'AI Agents', 'Playwright'],
     links: [
@@ -57,17 +59,21 @@ window.PORTFOLIO_PROJECTS = [
     id: 'erp-sekar-anom',
     num: '02',
     cats: 'erp',
-    category: 'ERP · Freelance',
-    status: 'Freelance · Production',
-    title: 'ERP for Sekar Anom Group (Tobacco Warehouse)',
+    category: 'ERP, Freelance',
+    status: 'Freelance, Production',
+    title: 'Warehouse ERP for Sekar Anom Group',
     role: 'System Analyst, Prompter & Project Manager',
-    timeline: '2026 · Freelance',
-    cover: 'assets/projects/erp-sekar-maju.webp',
+    timeline: '2026, Freelance',
+    cover: 'assets/projects/erp-weighing.webp',
     coverPosition: 'left top',
-    coverAlt: 'ERP Sekar Maju Sejahtera',
-    summary: 'Freelance ERP for Sekar Anom Group, one of the largest tobacco businesses in Madura. Covers farmer registration, sorting, weighing, cashier, stock, sample and regular shipments, plus analytics dashboards and Excel reports. Built with 1 Fullstack Developer.',
+    coverNotes: [
+      'At the scale, match the bale to its coupon and verify the net weight after tare.',
+      'At the cashier, look up the purchase coupon to check payment status and total net tonnage.'
+    ],
+    coverAlt: 'Bale lookup and gross and net weights in the warehouse weighing module',
+    summary: 'Warehouse staff needed to keep recording tobacco deliveries when the connection dropped. As system analyst and project manager, I worked with one full-stack developer to deliver an offline-capable ERP across 10+ modules and six access roles.',
     cardImpact: [
-      'End-to-end warehouse flow, sorting to delivery, in 10+ modules',
+      'Delivered 10+ warehouse modules with offline sync and six access roles.',
       '6 user roles with role-based access and offline-capable sync'
     ],
     chips: ['React', 'TypeScript', 'Laravel API', 'PostgreSQL', 'RBAC', 'Offline-first'],
@@ -76,7 +82,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     nda: { tag: 'Private', text: 'Client project. Source code and assets are protected, demo only.' },
     overview: [
-      'Freelance ERP built alongside 1 Fullstack Developer for Sekar Anom Group, one of the largest tobacco businesses in Madura. Digitizes end-to-end warehouse operations: farmer registration, sorting, weighing, cashier, stock management, sample and regular shipments, analytics dashboards, and Excel reporting.'
+      'At intake, staff find a bale by barcode or purchase coupon, record its weight and check the tare deduction. The cashier then uses the purchase coupon to track payment. The same system covers stock, sample shipments and regular deliveries.'
     ],
     challenge: [
       'Translating complex real-world warehouse workflows across tobacco sorting, weighing, cashiering, and dual shipment flows (sample & regular) into 10+ structured modules with 6 RBAC user roles and offline-capable synchronization resilient to field connectivity conditions.'
@@ -106,11 +112,11 @@ window.PORTFOLIO_PROJECTS = [
     id: 'ai-learning-tracker',
     num: '03',
     cats: 'ai erp',
-    category: 'AI Adoption · Vascomm',
+    category: 'AI Adoption, Vascomm',
     status: 'Internal Product',
     title: 'AI Learning Tracker',
     role: 'Product Manager',
-    timeline: '2026 · Vascomm',
+    timeline: '2026, Vascomm',
     cover: 'assets/projects/ai-learning-tracker.webp',
     coverPosition: 'left top',
     coverAlt: 'AI Learning Tracker dashboard',
@@ -151,62 +157,14 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    id: 'ai-personalized-learning',
+    id: 'ai-chatbot-rag',
     num: '04',
     cats: 'ai',
-    category: 'AI Platform · Vascomm',
-    status: 'Internal IP · Vascomm',
-    title: 'AI-Powered Personalized Learning Platform',
-    role: 'Product Manager',
-    timeline: '2025 · Vascomm',
-    cover: 'assets/projects/ai-learning.webp',
-    coverAlt: 'AI-Powered Personalized Learning Platform',
-    summary: 'Designed and developed an AI-based learning platform (STB) with adaptive learning paths based on students\' interests, talents, and learning styles, integrated with PKN values, education & healthcare career paths, and a "Generative AI for Educators" training program.',
-    cardImpact: [
-      'AI accuracy ≥75%, 20+ PKN modules & 4 user roles',
-      '20 institutions target & 85% AI training satisfaction'
-    ],
-    chips: ['PRD', 'AI/ML', 'Figma', 'User Research', 'Gamification', 'Notion'],
-    links: [],
-    nda: { tag: 'Private', text: 'Vascomm internal product, repo stays closed.' },
-    overview: [
-      'AI-based SaaS Learning Platform (STB) at PT Vascomm Solusi Teknologi delivering adaptive learning paths tailored to students\' interests, talents, and learning styles, while integrating PKN values and career paths in education and healthcare.',
-      'Complemented by a "Generative AI for Educators" training curriculum (covering Module 1: Dasar-dasar AI dan Generative AI and practical classroom AI tools) and designed across four core user roles — Admin, School, Teacher, and Student — grounded in UX research with 100+ educators and students.'
-    ],
-    challenge: [
-      'Conventional learning remains impersonal, making it difficult for students to find suited materials, for teachers to analyze progress, and for curricula to connect study with real career paths in education and healthcare.',
-      'Translated 100+ user interviews into user stories, user flows, wireframes, and a Notion PRD with Q1 2025 OKRs—while benchmarking against Ruangguru, Zenius, Duolingo, and Khan Academy and mitigating risks around data privacy (end-to-end encryption), initial AI accuracy, free school pilots, and teacher AI literacy.'
-    ],
-    result: [
-      'Shipped the end-to-end PRD, competitor feature matrix, risk & mitigation plan, adaptive learning prototypes across 4 roles, and educator AI training curriculum—achieving 100% core functionality readiness through UAT prior to go-to-market.',
-      'Built to achieve ≥75% AI recommendation accuracy, adoption across 20 educational institutions, 85% educator AI training satisfaction, and integration of 20+ PKN modules.'
-    ],
-    keyStats: [
-      { value: '≥ 75%', label: 'AI recommendation accuracy' },
-      { value: '20 Institutions', label: 'Targeted institutional adoption' },
-      { value: '85% Target', label: 'Educator AI training satisfaction' },
-      { value: '20+ Modules', label: 'Integrated PKN & career-path modules' }
-    ],
-    technologies: [
-      { group: 'PRODUCT & RESEARCH', items: ['PRD', 'User Research', 'Figma', 'Notion', 'ClickUp'] },
-      { group: 'AI & EXPERIENCE', items: ['AI/ML', 'Gamification'] }
-    ],
-    gallery: [
-      { title: 'Adaptive Learning Interface', caption: 'STB Learn dashboard featuring AI-recommended daily learning paths, Visual learning-style indicator, and student progress tracking.', image: 'assets/projects/ai-learning.webp' },
-      { title: 'PRD, OKRs & Risk Mitigation', caption: '[Gallery Slot 02] — Notion PRD with Q1 2025 OKRs and Risk & Mitigation Matrix (data encryption, dataset growth, free school pilots, and teacher training).', image: null },
-      { title: 'Competitor Benchmark Matrix', caption: '[Gallery Slot 03] — Feature comparison across Ruangguru, Zenius, Duolingo, Khan Academy, and STB (AI recommendations, gamification, real-time reports, freemium model).', image: null },
-      { title: 'Generative AI for Educators', caption: '[Gallery Slot 04] — Curriculum outline for Module 1 ("Dasar-dasar AI dan Generative AI") equipping teachers with practical AI workflows.', image: null }
-    ]
-  },
-  {
-    id: 'ai-chatbot-rag',
-    num: '05',
-    cats: 'ai',
-    category: 'AI Product · Vascomm',
-    status: 'B2B SaaS · Sitamoto.ai',
+    category: 'AI Product, Vascomm',
+    status: 'B2B SaaS, Sitamoto.ai',
     title: 'AI Chatbot RAG',
     role: 'Product Manager',
-    timeline: '2025 · Vascomm',
+    timeline: '2025, Vascomm',
     cover: 'assets/projects/knowledge-base.webp',
     coverAlt: 'AI Chatbot RAG',
     summary: 'RAG-based chatbot that answers based on company knowledge base — active 24/7. Supports multi-channel (WhatsApp, website, CRM), custom personas per department, and automatic escalation to human agents.',
@@ -245,13 +203,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ai-screening-cv',
-    num: '06',
+    num: '05',
     cats: 'ai',
-    category: 'HR Tech · Vascomm',
+    category: 'HR Tech, Vascomm',
     status: 'Confidential HR Build',
     title: 'AI Screening CV',
     role: 'Product Manager',
-    timeline: '2025 · Vascomm',
+    timeline: '2025, Vascomm',
     cover: 'assets/projects/confidential.webp',
     coverAlt: 'AI Screening CV',
     summary: 'Automated CV screening & ranking system based on configurable job criteria. Processes up to 500 CVs in under 5 minutes with scoring breakdown, red flag alerts, and shortlist export.',
@@ -290,13 +248,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ai-enrichment',
-    num: '07',
+    num: '06',
     cats: 'ai growth',
-    category: 'Sales Tech · Vascomm',
+    category: 'Sales Tech, Vascomm',
     status: 'Internal Automation',
     title: 'AI Enrichment',
     role: 'Product Manager',
-    timeline: '2025 · Vascomm',
+    timeline: '2025, Vascomm',
     cover: 'assets/projects/ai-enrichment.webp',
     coverAlt: 'AI Enrichment',
     summary: 'AI module that auto-generates personalized first-touch emails/messages for each new lead based on name, company, industry, and role. Integrates with HubSpot, Gmail, WhatsApp Business API, and Google Sheets.',
@@ -335,13 +293,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-bootcamp-v2',
-    num: '08',
+    num: '07',
     cats: 'erp growth',
-    category: 'Landing Page · Eduwork',
-    status: 'Shipped · 4-Week Sprint',
+    category: 'Landing Page, Eduwork',
+    status: 'Shipped, 4-Week Sprint',
     title: 'Bootcamp V2 Landing Page',
     role: 'Project Manager',
-    timeline: '2024 · Eduwork',
+    timeline: '2024, Eduwork',
     cover: 'assets/projects/landing-page-v2.webp',
     coverAlt: 'Bootcamp V2 Landing Page',
     summary: 'Coordinated end-to-end development of Eduwork\'s Bootcamp V2 Landing Page — covering class preview, tiered pricing, 12–24 sessions, 600+ alumni, 500+ hiring partners, 4-stage bootcamp flow, FAQ, and registration.',
@@ -381,13 +339,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-header-menu',
-    num: '09',
+    num: '08',
     cats: 'growth',
-    category: 'Product Design · Eduwork',
+    category: 'Product Design, Eduwork',
     status: 'UX & IA Redesign',
     title: 'Eduwork Header Menu Improvement',
     role: 'Product Manager',
-    timeline: '2024 · Eduwork',
+    timeline: '2024, Eduwork',
     cover: 'assets/projects/header.webp',
     coverAlt: 'Eduwork Header Menu Improvement',
     summary: 'Redesigned the Eduwork website header menu, adding three structured pillars: Learning (Bootcamp, Private Class, 1on1, Video Course), Community, and Opportunities — backed by Whimsical sitemaps and Figma explorations.',
@@ -426,13 +384,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'eduwork-investor-pitch-deck',
-    num: '10',
+    num: '09',
     cats: 'growth',
-    category: 'Business Strategy · Eduwork',
-    status: 'Fundraising · NDA',
+    category: 'Business Strategy, Eduwork',
+    status: 'Fundraising, NDA',
     title: 'Eduwork Investor Pitch Deck',
     role: 'Project Manager',
-    timeline: '2024 · Eduwork',
+    timeline: '2024, Eduwork',
     cover: 'assets/projects/pitchdeck-investor.webp',
     coverAlt: 'Eduwork Investor Pitch Deck',
     summary: 'Developed a comprehensive investor pitch deck supporting a $2M fundraising ask — detailing Use of Funds (55.2% Product Dev, 29.6% Marketing, 15.2% Ops) and multi-segment EdTech revenue streams.',
@@ -453,7 +411,7 @@ window.PORTFOLIO_PROJECTS = [
       'Delivered an executive-ready fundraising presentation for a $2M ask, featuring Use of Funds allocation (55.2% Product Development, 29.6% Marketing, 15.2% Operational) and a detailed IDR revenue stream model (Rp 100K/month subscription, 40%/60% mentor split, Private Mentoring, Bootcamp, Video Course, 1on1 Consultation, Outsource, Headhunter, and Enterprise Services).'
     ],
     keyStats: [
-      { value: '$2M Ask', label: '55.2% Product · 29.6% Mktg · 15.2% Ops' },
+      { value: '$2M Ask', label: '55.2% Product, 29.6% Mktg, 15.2% Ops' },
       { value: '100K / mo', label: 'Core student subscription tier (IDR)' },
       { value: '8 Streams', label: 'B2C training & B2B talent revenue model' },
       { value: '40% / 60%', label: 'Mentor–platform revenue share flow' }
@@ -471,13 +429,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-login-ux',
-    num: '11',
+    num: '10',
     cats: 'growth',
-    category: 'Product Design · Vidio',
+    category: 'Product Design, Vidio',
     status: 'Research & UX Strategy',
     title: 'Vidio Login UX Optimization',
     role: 'Product Designer',
-    timeline: '2023 · Vidio',
+    timeline: '2023, Vidio',
     cover: 'assets/projects/confidential.webp',
     coverAlt: 'Vidio Login UX Optimization',
     summary: 'Benchmarked user login challenges across platforms and designed data-driven UX improvements targeting a higher login success rate.',
@@ -516,13 +474,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-express-bottomsheets',
-    num: '12',
+    num: '11',
     cats: 'growth',
-    category: 'CRM · Vidio',
-    status: 'Production · Live Events',
+    category: 'CRM, Vidio',
+    status: 'Production, Live Events',
     title: 'Vidio Express Bottomsheets (MoEngage)',
     role: 'CRM / Lifecycle PM',
-    timeline: '2023 · Vidio',
+    timeline: '2023, Vidio',
     cover: 'assets/projects/bottomsheets.webp',
     coverAlt: 'Vidio Express Bottomsheets',
     summary: 'Built in-app bottomsheets, modals, and countdown promo templates using HTML, CSS & JavaScript via MoEngage — including Vidio Express blockers (Device & Package), series offers (Merajut Dendam), onboarding, and subscription promos.',
@@ -562,13 +520,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'vidio-promotional-banner',
-    num: '13',
+    num: '12',
     cats: 'growth',
-    category: 'Product Banner · Vidio',
+    category: 'Product Banner, Vidio',
     status: 'Campaign Assets',
     title: 'Vidio Promotional Banner Design',
     role: 'Visual / Product Designer',
-    timeline: '2023 · Vidio',
+    timeline: '2023, Vidio',
     cover: 'assets/projects/moengage.webp',
     coverAlt: 'Vidio Promotional Banner Design',
     summary: 'Designed promotional banners for EPL Big Match (Arsenal vs. Manchester United), BRI Liga 1 Super Big Match (Persija Jakarta vs. Persib Bandung), and Vidio Original Series (Virgin Mom 2) to drive Platinum & Premier League upgrades.',
@@ -608,13 +566,13 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bangkit-cloud-capstone',
-    num: '14',
+    num: '13',
     cats: 'erp',
-    category: 'Cloud · Bangkit Academy',
-    status: 'Distinction · 94.35/100',
+    category: 'Cloud, Bangkit Academy',
+    status: 'Distinction, 94.35/100',
     title: 'Cloud Computing Capstone Project',
     role: 'Cloud Engineer (Cohort)',
-    timeline: '2023 · Bangkit Academy',
+    timeline: '2023, Bangkit Academy',
     cover: 'assets/projects/bangkit.webp',
     coverAlt: 'Cloud Computing Capstone Project',
     summary: 'Top 50 in Pitch Your Capstone Project Challenge and Top 68 in Capstone Product-Based category at Bangkit Academy 2023. Graduated with Distinction.',

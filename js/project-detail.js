@@ -56,12 +56,18 @@
 
   const projects = window.PORTFOLIO_PROJECTS || [];
   const params = new URLSearchParams(window.location.search);
-  const reqId = params.get('id');
-  const currentIndex = Math.max(0, projects.findIndex(p => p.id === reqId));
-  const project = projects[currentIndex] || projects[0];
+  const reqId = params.get('id') || document.documentElement.dataset.projectId;
+  const currentIndex = projects.findIndex(p => p.id === reqId);
+  const project = projects[currentIndex];
   const root = document.getElementById('caseRoot');
 
-  if (!project || !root) return;
+  if (!root) return;
+  if (!project) {
+    root.innerHTML = '<section class="case-hero"><div class="container"><h1 class="case-title">Project not found</h1><p>That project link may be incomplete or outdated.</p><a class="back-link" href="index.html#projects">← Browse all projects</a></div></section>';
+    root.setAttribute('aria-busy', 'false');
+    document.title = 'Project not found | Muhammad Firmansyah';
+    return;
+  }
 
   document.title = `${project.title} | Muhammad Firmansyah`;
 
@@ -92,7 +98,7 @@
     </div>
   `).join('');
 
-  const galleryHtml = (project.gallery || []).map((item, idx) => `
+  const galleryHtml = (project.gallery || []).filter(item => item.image).map((item, idx) => `
     <figure class="gallery-card">
       <div class="gallery-media">
         ${item.image
@@ -105,7 +111,7 @@
       </div>
       <figcaption class="gallery-caption-box">
         <div class="gallery-caption-title">${esc(item.title)}</div>
-        <p class="gallery-caption-desc">${esc(item.caption)}</p>
+        <p class="gallery-caption-desc">${esc(item.caption.replace(/^\[Gallery Slot \d+\] — /, ''))}</p>
       </figcaption>
     </figure>
   `).join('');
@@ -116,11 +122,11 @@
   }
 
   const moreHtml = otherProjects.map(op => `
-    <a class="more-card" href="project.html?id=${encodeURIComponent(op.id)}">
+    <a class="more-card" href="projects/${encodeURIComponent(op.id)}.html">
       <img class="more-thumb" src="${esc(op.cover)}" alt="${esc(op.title)}" decoding="async" />
       <div>
         <div class="more-title">${esc(op.title)}</div>
-        <div class="more-role">${esc(op.role)} · ${esc(op.timeline)}</div>
+        <div class="more-role">${esc(op.role)}, ${esc(op.timeline)}</div>
       </div>
     </a>
   `).join('');
@@ -140,7 +146,7 @@
 
         <div class="case-hero-grid">
           <div class="case-hero-copy">
-            <div class="case-eyebrow">${esc(project.num)} · ${esc(project.category)}</div>
+            <div class="case-eyebrow">${esc(project.num)}, ${esc(project.category)}</div>
             <h1 class="case-title">${esc(project.title)}</h1>
             ${project.summary ? `<p class="case-summary">${esc(project.summary)}</p>` : ''}
 
@@ -153,10 +159,15 @@
             </div>
           </div>
 
-          <div class="cover-frame">
-            <img src="${esc(project.cover)}" alt="${esc(project.coverAlt || project.title)}"${coverPosStyle} data-lb-title="${esc(project.title)}" decoding="async" />
-            <span class="cover-zoom-hint">⤢ Click to inspect</span>
-          </div>
+          <figure class="case-visual">
+            <div class="cover-frame">
+              <img src="${esc(project.cover)}" alt="${esc(project.coverAlt || project.title)}"${coverPosStyle} data-lb-title="${esc(project.title)}" decoding="async" />
+              <span class="cover-zoom-hint">⤢ Click to inspect</span>
+            </div>
+            ${project.coverNotes ? `<figcaption class="workflow-notes"><ol>
+              ${project.coverNotes.map(note => `<li>${esc(note)}</li>`).join('')}
+            </ol></figcaption>` : ''}
+          </figure>
         </div>
       </div>
     </section>
@@ -206,13 +217,14 @@
       </div>
     </section>
 
-    <section class="detail-band" id="gallery">
+    ${galleryHtml ? `<section class="detail-band" id="gallery">
       <div class="container">
         <div class="band-eyebrow">GALLERY</div>
         <div class="gallery-grid">${galleryHtml}</div>
       </div>
     </section>
 
+    ` : ''}
     <section class="detail-band alt" id="more-projects">
       <div class="container">
         <div class="band-eyebrow">MORE PROJECTS</div>
@@ -221,6 +233,18 @@
       </div>
     </section>
   `;
+
+  root.setAttribute('aria-busy', 'false');
+  if (params.get('from') === 'projects') {
+    const filter = params.get('filter');
+    const backParams = new URLSearchParams();
+    if (['all', 'ai', 'erp', 'growth'].includes(filter)) backParams.set('filter', filter);
+    if (params.get('project')) backParams.set('project', params.get('project'));
+    if (params.get('q')) backParams.set('q', params.get('q'));
+    if (params.get('show') === 'all') backParams.set('show', 'all');
+    const backUrl = 'index.html?' + backParams.toString() + '#projects';
+    root.querySelectorAll('a[href="index.html#projects"]').forEach(link => { link.href = backUrl; });
+  }
 
   initLightbox(
     document.querySelectorAll('[data-lb-title]'),

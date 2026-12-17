@@ -4,35 +4,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="theme-color" content="#090d0f" />
   <meta name="description" content="Muhammad Firmansyah — Product Manager & Project Manager delivering AI platforms, EdTech, ERP, and OTT streaming products from requirements to go-live." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Muhammad Firmansyah | Product Manager &amp; AI Product Builder" />
-  <meta property="og:description" content="Product Manager with 1+ year of experience delivering AI products, EdTech, ERP, and OTT streaming solutions from discovery and PRDs to go-live." />
-  <meta property="og:image" content="assets/profile.webp" />
+  <meta property="og:description" content="Product Manager delivering AI products, EdTech, ERP, and OTT streaming solutions from discovery and PRDs to go-live." />
+  <meta property="og:image" content="https://firmansyxh.github.io/portofolio_muhammad_firmansyah/assets/profile.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Muhammad Firmansyah | Product Manager &amp; AI Product Builder" />
   <meta name="twitter:description" content="Product Manager delivering AI platforms, EdTech, ERP, and digital products end-to-end." />
-  <meta name="twitter:image" content="assets/profile.webp" />
+  <meta name="twitter:image" content="https://firmansyxh.github.io/portofolio_muhammad_firmansyah/assets/profile.webp" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <title>Muhammad Firmansyah | Product Manager &amp; AI Product Builder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/home.css?v=a223a6c7" />
+  <link rel="stylesheet" href="css/arc-theme.css?v=arc138" />
 </head>
 
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
+  <div class="motion-field" aria-hidden="true"><span class="motion-orb motion-orb-one"></span><span class="motion-orb motion-orb-two"></span><span class="motion-ring"></span></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- HEADER -->
   <header class="site-nav">
     <a href="#hero" class="nav-brand">
-      <span class="brand-mark">MF</span>
       <span>Muhammad Firmansyah</span>
     </a>
 
@@ -48,7 +49,7 @@
 
     <div class="nav-right">
       <a href="#contact" class="nav-cta">Contact</a>
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-controls="mobileDrawer" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="4" y1="7" x2="20" y2="7" />
           <line x1="4" y1="12" x2="20" y2="12" />
@@ -73,12 +74,21 @@
   <main>
     <!-- HERO -->
     <section id="hero">
+      <div class="hero-film-overlay" aria-hidden="true"></div>
+      <svg class="hero-cables" viewBox="0 0 1100 900" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g class="cable-cores">
+          <path class="cable-core cable-blue" d="M 20 -80 L 418.377 472 C 497.764 582 600 750 600 980" />
+          <path class="cable-core cable-green" d="M 96 -80 L 861 980" />
+          <path class="cable-core cable-yellow" d="M 172 -80 L 937 980" />
+          <path class="cable-core cable-red" d="M 248 -80 L 1013 980" />
+        </g>
+      </svg>
       <div class="container">
         <div class="hero-grid">
           <div class="hero-left">
             <div class="hero-status">
               <span class="status-dot"></span>
-              <span>Open to work</span>
+              <span>Open for opportunity</span>
               <span class="sep">/</span>
               <span class="hi">Product Manager &amp; AI Builder</span>
               <span class="sep">/</span>
@@ -114,7 +124,7 @@
 
             <div class="hero-metrics">
               <div>
-                <div class="metric-val">14</div>
+                <div class="metric-val">13</div>
                 <div class="metric-lbl">Projects</div>
               </div>
               <div>
@@ -132,17 +142,6 @@
             </div>
           </div>
 
-          <div class="hero-right">
-            <div class="hud-frame">
-              <div class="hud-inner">
-                <img src="assets/profile.webp" alt="Muhammad Firmansyah" class="hud-photo" decoding="async" />
-                <div class="hud-vignette" aria-hidden="true"></div>
-                <span class="hud-corner hud-tl" aria-hidden="true"></span>
-                <span class="hud-corner hud-br" aria-hidden="true"></span>
-                <div class="hud-pill">FIELD UNIT · PM-01</div>
-              </div>
-            </div>
-          </div>
         </div>
 
         <div class="hero-scroll-hint" aria-hidden="true">
@@ -160,20 +159,20 @@
       <div class="marquee-stage">
         <div class="marquee-row">
           <div class="marquee-track dir-left" id="marqueeRow1">
-            <div class="tool-pill"><img src="assets/icons/jira.svg" alt="Jira" /><span>Jira</span></div>
-            <div class="tool-pill"><img src="assets/icons/confluence.svg" alt="Confluence" /><span>Confluence</span></div>
-            <div class="tool-pill"><img src="assets/icons/clickup.svg" alt="ClickUp" /><span>ClickUp</span></div>
-            <div class="tool-pill"><img src="assets/icons/trello.svg" alt="Trello" /><span>Trello</span></div>
-            <div class="tool-pill"><img src="assets/icons/notion.svg" alt="Notion" /><span>Notion</span></div>
-            <div class="tool-pill"><img src="assets/icons/figma.svg" alt="Figma" /><span>Figma</span></div>
-            <div class="tool-pill"><img src="assets/icons/canva.svg" alt="Canva" /><span>Canva</span></div>
-            <div class="tool-pill"><img src="assets/icons/moengage.png" alt="MoEngage" class="rounded-icon" /><span>MoEngage</span></div>
-            <div class="tool-pill"><img src="assets/icons/hubspot.svg" alt="HubSpot" /><span>HubSpot</span></div>
-            <div class="tool-pill"><img src="assets/icons/googleanalytics.svg" alt="Google Analytics" /><span>Google Analytics</span></div>
-            <div class="tool-pill"><img src="assets/icons/googleworkspace.svg" alt="Google Workspace" /><span>Google Workspace</span></div>
-            <div class="tool-pill"><img src="assets/icons/googlegemini.svg" alt="Gemini API" /><span>Gemini API</span></div>
+            <div class="tool-pill"><img src="assets/icons/jira.svg" alt="" /><span>Jira</span></div>
+            <div class="tool-pill"><img src="assets/icons/confluence.svg" alt="" /><span>Confluence</span></div>
+            <div class="tool-pill"><img src="assets/icons/clickup.svg" alt="" /><span>ClickUp</span></div>
+            <div class="tool-pill"><img src="assets/icons/trello.svg" alt="" /><span>Trello</span></div>
+            <div class="tool-pill"><img src="assets/icons/notion.svg" alt="" /><span>Notion</span></div>
+            <div class="tool-pill"><img src="assets/icons/figma.svg" alt="" /><span>Figma</span></div>
+            <div class="tool-pill"><img src="assets/icons/canva.svg" alt="" /><span>Canva</span></div>
+            <div class="tool-pill"><img src="assets/icons/moengage.png" alt="" class="rounded-icon" /><span>MoEngage</span></div>
+            <div class="tool-pill"><img src="assets/icons/hubspot.svg" alt="" /><span>HubSpot</span></div>
+            <div class="tool-pill"><img src="assets/icons/googleanalytics.svg" alt="" /><span>Google Analytics</span></div>
+            <div class="tool-pill"><img src="assets/icons/googleworkspace.svg" alt="" /><span>Google Workspace</span></div>
+            <div class="tool-pill"><img src="assets/icons/googlegemini.svg" alt="" /><span>Gemini API</span></div>
             <div class="tool-pill">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#ccff00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#ed8a48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <ellipse cx="12" cy="5" rx="8" ry="3" />
                 <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
                 <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
@@ -181,35 +180,35 @@
               <span>RAG</span>
             </div>
             <div class="tool-pill">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#ccff00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#58cbd4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" />
                 <path d="M19 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z" />
               </svg>
               <span>LLM Integration</span>
             </div>
-            <div class="tool-pill"><img src="assets/icons/whatsapp.svg" alt="WhatsApp API" /><span>WhatsApp API</span></div>
-            <div class="tool-pill"><img src="assets/icons/googlesheets.svg" alt="Google Sheets API" /><span>Google Sheets</span></div>
+            <div class="tool-pill"><img src="assets/icons/whatsapp.svg" alt="" /><span>WhatsApp API</span></div>
+            <div class="tool-pill"><img src="assets/icons/googlesheets.svg" alt="" /><span>Google Sheets</span></div>
           </div>
         </div>
 
         <div class="marquee-row">
           <div class="marquee-track dir-right" id="marqueeRow2">
-            <div class="tool-pill"><img src="assets/icons/nextjs.svg" alt="Next.js" /><span>Next.js</span></div>
-            <div class="tool-pill"><img src="assets/icons/typescript.svg" alt="TypeScript" /><span>TypeScript</span></div>
-            <div class="tool-pill"><img src="assets/icons/react.svg" alt="React" /><span>React</span></div>
-            <div class="tool-pill"><img src="assets/icons/express.svg" alt="Express" /><span>Express</span></div>
-            <div class="tool-pill"><img src="assets/icons/laravel.svg" alt="Laravel" /><span>Laravel API</span></div>
-            <div class="tool-pill"><img src="assets/icons/postgresql.svg" alt="PostgreSQL" /><span>PostgreSQL</span></div>
-            <div class="tool-pill"><img src="assets/icons/sqlite.svg" alt="SQLite" /><span>SQLite</span></div>
-            <div class="tool-pill"><img src="assets/icons/googlecloud.svg" alt="Google Cloud" /><span>Google Cloud</span></div>
-            <div class="tool-pill"><img src="assets/icons/ansible.svg" alt="Ansible" /><span>Ansible</span></div>
-            <div class="tool-pill"><img src="assets/icons/playwright.svg" alt="Playwright" /><span>Playwright</span></div>
-            <div class="tool-pill"><img src="assets/icons/postman.svg" alt="Postman" /><span>Postman</span></div>
-            <div class="tool-pill"><img src="assets/icons/github.svg" alt="GitHub" /><span>GitHub</span></div>
-            <div class="tool-pill"><img src="assets/icons/vercel.svg" alt="Vercel" /><span>Vercel</span></div>
-            <div class="tool-pill"><img src="assets/icons/javascript.svg" alt="JavaScript" /><span>JavaScript</span></div>
-            <div class="tool-pill"><img src="assets/icons/html5.svg" alt="HTML5" /><span>HTML5</span></div>
-            <div class="tool-pill"><img src="assets/icons/css3.svg" alt="CSS3" /><span>CSS3</span></div>
+            <div class="tool-pill"><img src="assets/icons/nextjs.svg" alt="" /><span>Next.js</span></div>
+            <div class="tool-pill"><img src="assets/icons/typescript.svg" alt="" /><span>TypeScript</span></div>
+            <div class="tool-pill"><img src="assets/icons/react.svg" alt="" /><span>React</span></div>
+            <div class="tool-pill"><img src="assets/icons/express.svg" alt="" /><span>Express</span></div>
+            <div class="tool-pill"><img src="assets/icons/laravel.svg" alt="" /><span>Laravel API</span></div>
+            <div class="tool-pill"><img src="assets/icons/postgresql.svg" alt="" /><span>PostgreSQL</span></div>
+            <div class="tool-pill"><img src="assets/icons/sqlite.svg" alt="" /><span>SQLite</span></div>
+            <div class="tool-pill"><img src="assets/icons/googlecloud.svg" alt="" /><span>Google Cloud</span></div>
+            <div class="tool-pill"><img src="assets/icons/ansible.svg" alt="" /><span>Ansible</span></div>
+            <div class="tool-pill"><img src="assets/icons/playwright.svg" alt="" /><span>Playwright</span></div>
+            <div class="tool-pill"><img src="assets/icons/postman.svg" alt="" /><span>Postman</span></div>
+            <div class="tool-pill"><img src="assets/icons/github.svg" alt="" /><span>GitHub</span></div>
+            <div class="tool-pill"><img src="assets/icons/vercel.svg" alt="" /><span>Vercel</span></div>
+            <div class="tool-pill"><img src="assets/icons/javascript.svg" alt="" /><span>JavaScript</span></div>
+            <div class="tool-pill"><img src="assets/icons/html5.svg" alt="" /><span>HTML5</span></div>
+            <div class="tool-pill"><img src="assets/icons/css3.svg" alt="" /><span>CSS3</span></div>
           </div>
         </div>
       </div>
@@ -218,54 +217,43 @@
     <!-- 01 ABOUT -->
     <section id="about" class="band alt">
       <div class="container">
-        <div class="sec-head fade-up">
-          <div class="sec-index">01</div>
-          <div>
-            <div class="sec-eyebrow">ABOUT</div>
-            <h2 class="sec-title">Turning complexity into shipped products</h2>
+        <article class="profile-spread" aria-labelledby="about-title">
+          <div class="profile-portrait">
+            <img src="assets/profile.webp" alt="Muhammad Firmansyah" loading="lazy" decoding="async" />
           </div>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-copy fade-up">
-            <p>
-              I'm a <strong>Product Manager and Project Manager</strong> with a strong foundation in translating complex
-              business challenges into scalable digital products. My work sits at the intersection of technology,
-              design, and human-centered thinking.
-            </p>
-            <p>
-              With <strong>1+ year of hands-on experience</strong> across AI platforms, edtech, and OTT streaming, I work
-              closely with cross-functional teams throughout the full product lifecycle — from discovery and user
-              research to PRDs, UAT, launch, and iteration.
-            </p>
-            <p>
-              I graduated with a <strong>Bachelor's in Information Technology</strong> from Telkom University Surabaya
-              with a <strong>3.62 GPA (Cum Laude)</strong>, and completed Bangkit Academy's Cloud Computing path,
-              graduating with <strong>Distinction (94.35/100)</strong>.
-            </p>
+          <div class="profile-intro">
+            <h2 id="about-title">About me</h2>
+            <p class="profile-role">Product Manager &amp; Project Manager</p>
+            <p>I’m Muhammad Firmansyah. I turn business problems into digital products, from AI learning platforms to warehouse systems. My work starts with understanding the people who use them.</p>
+            <p>I work with design, engineering and QA to turn that research into specifications, test decisions with users and bring products to launch.</p>
+            <ul class="profile-skills" aria-label="Areas of expertise">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Product strategy<br />&amp; execution</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M18 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5M6 5a3 3 0 0 0 0 6m-1 3a5 5 0 0 0-4 5"/></svg>Cross-functional<br />leadership</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><rect x="9" y="9" width="6" height="6"/></svg>AI product<br />implementation</li>
+            </ul>
           </div>
+        </article>
 
-          <div class="about-cards fade-up">
-            <div class="info-card">
-              <div class="info-card-label">Education</div>
-              <div class="info-card-title">B.Sc. Information Technology</div>
-              <div class="info-card-sub">Telkom University Surabaya · GPA 3.62 (Cum Laude)</div>
-            </div>
-            <div class="info-card">
-              <div class="info-card-label">Based In &amp; Languages</div>
-              <div class="info-card-title">Pamekasan, Indonesia</div>
-              <div class="info-card-sub">Bahasa Indonesia (Native) · English (Intermediate) · Remote &amp; hybrid</div>
-            </div>
-            <div class="info-card">
-              <div class="info-card-label">Focus</div>
-              <div class="info-card-title">AI-First Product Delivery</div>
-              <div class="info-card-sub">Discovery, PRD, RAG, LLM integration &amp; UAT</div>
-            </div>
-            <div class="info-card">
-              <div class="info-card-label">Cloud &amp; AI</div>
-              <div class="info-card-title">Bangkit Distinction</div>
-              <div class="info-card-sub">Cloud Computing Path · Spec-driven AI workflows</div>
-            </div>
+        <div class="about-cards fade-up">
+          <div class="info-card">
+            <div class="info-card-label">Focus</div>
+            <div class="info-card-title">AI-First Product Delivery</div>
+            <div class="info-card-sub">Discovery, PRD, RAG, LLM integration &amp; UAT</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Expertise</div>
+            <div class="info-card-title">Product &amp; Project Management</div>
+            <div class="info-card-sub">Product discovery, Cross-functional execution, Delivery</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Product Experience</div>
+            <div class="info-card-title">Digital Products</div>
+            <div class="info-card-sub">AI platforms, EdTech, ERP, OTT streaming</div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-label">Based In &amp; Languages</div>
+            <div class="info-card-title">Pamekasan, Indonesia</div>
+            <div class="info-card-sub">Bahasa Indonesia (Native), English (Intermediate)</div>
           </div>
         </div>
       </div>
@@ -289,7 +277,7 @@
               <div class="exp-top">
                 <div>
                   <h3 class="exp-title">Product Manager</h3>
-                  <div class="exp-company">PT Vascomm Solusi Teknologi · Sidoarjo, Indonesia</div>
+                  <div class="exp-company">PT Vascomm Solusi Teknologi, Sidoarjo, Indonesia</div>
                 </div>
                 <span class="exp-date">Feb 2025 — Present</span>
               </div>
@@ -314,7 +302,7 @@
               <div class="exp-top">
                 <div>
                   <h3 class="exp-title">Product Manager Intern</h3>
-                  <div class="exp-company">PT Eduwork.id · Yogyakarta, Indonesia</div>
+                  <div class="exp-company">PT Eduwork.id, Yogyakarta, Indonesia</div>
                 </div>
                 <span class="exp-date">Mar 2024 — Jun 2024</span>
               </div>
@@ -334,7 +322,7 @@
               <div class="exp-top">
                 <div>
                   <h3 class="exp-title">Product Designer Intern</h3>
-                  <div class="exp-company">PT Vidio Dot Com · Jakarta, Indonesia</div>
+                  <div class="exp-company">PT Vidio Dot Com, Jakarta, Indonesia</div>
                 </div>
                 <span class="exp-date">Aug 2023 — Dec 2023</span>
               </div>
@@ -365,18 +353,26 @@
 
         <div class="proj-toolbar fade-up">
           <p class="proj-note">
-            Open builds link straight to the repo or live demo. Client and employer IP stay private by design — want a
-            walkthrough? <a href="#contact">Ask me</a> and I'll demo it live. Click <strong>Case Study →</strong> for full breakdown or any screenshot to zoom.
+            Explore selected projects below. Open a case study for the full story, demo links, and project details.
           </p>
-          <div class="proj-filters" role="tablist" aria-label="Filter projects">
-            <button type="button" class="filter-btn active" data-filter="all">All (14)</button>
-            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Automation</button>
-            <button type="button" class="filter-btn" data-filter="erp">ERP &amp; Web</button>
-            <button type="button" class="filter-btn" data-filter="growth">Product &amp; Growth</button>
+          <div class="proj-controls">
+            <div class="project-search-wrap">
+              <label class="project-search-label" for="projectSearch">Search projects</label>
+              <input class="project-search" id="projectSearch" type="search" placeholder="Search by project, role, or tool" autocomplete="off" />
+            </div>
+            <div class="proj-filters" role="group" aria-label="Filter projects">
+              <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (13)</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-filter="ai">AI &amp; Automation</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-filter="erp">ERP &amp; Web</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-filter="growth">Product &amp; Growth</button>
+            </div>
           </div>
         </div>
 
-        <div class="projects-grid" id="projectsGrid"></div>
+        <p class="project-results" id="projectResults" role="status" aria-live="polite"></p>
+        <div class="projects-grid" id="projectsGrid" aria-busy="true"><div class="skeleton-card" aria-hidden="true"><div class="skeleton-block skeleton-image"></div><div class="skeleton-block skeleton-line"></div><div class="skeleton-block skeleton-line short"></div></div><div class="skeleton-card" aria-hidden="true"><div class="skeleton-block skeleton-image"></div><div class="skeleton-block skeleton-line"></div><div class="skeleton-block skeleton-line short"></div></div></div>
+        <div class="projects-more"><button type="button" class="btn-secondary" id="showMoreProjects" aria-controls="projectsGrid" aria-expanded="false" hidden>Show more projects ↓</button></div>
+        <noscript>Enable JavaScript to view and search the projects.</noscript>
       </div>
     </section>
 
@@ -391,53 +387,36 @@
           </div>
         </div>
 
-        <div class="how-grid">
-          <article class="how-card fade-up">
-            <span class="how-step">01 · Discovery</span>
-            <h3 class="how-title">Requirements &amp; User Research</h3>
-            <p class="how-desc">Conducting stakeholder interviews, 100+ educator/student research sessions, cross-platform benchmarking, and operational pain-point audits across 7 internal divisions.</p>
-            <div class="how-artifacts">
-              <span class="chip">User Interviews</span>
-              <span class="chip">Benchmarking</span>
-              <span class="chip">Division Audit</span>
-            </div>
-          </article>
-
-          <article class="how-card fade-up">
-            <span class="how-step">02 · Specification</span>
-            <h3 class="how-title">PRDs, Briefs &amp; Spec-Driven Flows</h3>
-            <p class="how-desc">Translating business needs into clear PRDs, user stories, user flows, and traceable meeting minutes (MoM) — plus 25 written technical specs powering AI-assisted delivery.</p>
-            <a class="how-link" href="https://github.com/FIrmansyxh/IELTS-Learning-Platform/tree/main/specifications" target="_blank" rel="noopener noreferrer">View 25 sample specs ↗</a>
-            <div class="how-artifacts">
-              <span class="chip">PRD &amp; Briefs</span>
-              <span class="chip">User Flows</span>
-              <span class="chip">MoM &amp; Action Log</span>
-            </div>
-          </article>
-
-          <article class="how-card fade-up">
-            <span class="how-step">03 · Execution</span>
-            <h3 class="how-title">Prioritization &amp; Agile Delivery</h3>
-            <p class="how-desc">Prioritizing backlogs by effort and urgency, running sprint planning and backlog grooming, escalating blockers early, and aligning Web, UI/UX, QA, and Design (+20% efficiency).</p>
-            <div class="how-artifacts">
-              <span class="chip">Effort × Urgency</span>
-              <span class="chip">Sprint Planning</span>
-              <span class="chip">Risk Escalation</span>
-            </div>
-          </article>
-
-          <article class="how-card fade-up">
-            <span class="how-step">04 · Launch &amp; AI</span>
-            <h3 class="how-title">UAT, Go-Live &amp; AI Literacy</h3>
-            <p class="how-desc">Coordinating UAT across 3 concurrent AI products to 100% core functionality readiness before go-live, followed by KPI monitoring and company-wide AI literacy training.</p>
-            <a class="how-link" href="project.html?id=ai-learning-tracker">See AI Adoption Tracker ↗</a>
-            <div class="how-artifacts">
-              <span class="chip">UAT Sign-off</span>
-              <span class="chip">KPI Monitoring</span>
-              <span class="chip">AI Enablement</span>
-            </div>
-          </article>
-        </div>
+        <p class="process-intro fade-up">From a question to a product in use — four connected stages, with learning carried into the next iteration.</p>
+        <ol class="process-flow" aria-label="Four stages of product delivery">
+          <li class="process-stage fade-up">
+            <div class="process-node"><span>01</span></div>
+            <div class="process-content"><span class="how-step">Discovery</span><h3 class="how-title">Understand the problem</h3>
+              <p class="how-desc">Stakeholder interviews, research with 100+ educators and students, benchmarking, and pain-point audits across 7 divisions.</p>
+              <div class="process-output"><span>OUTPUT</span> User insights, Opportunities</div></div>
+          </li>
+          <li class="process-stage fade-up">
+            <div class="process-node"><span>02</span></div>
+            <div class="process-content"><span class="how-step">Specification</span><h3 class="how-title">Make the direction clear</h3>
+              <p class="how-desc">Turn business needs into PRDs, user stories, flows, and traceable decisions that align the team.</p>
+              <div class="process-output"><span>OUTPUT</span> PRDs, User flows, Specs</div>
+              <a class="how-link" href="https://github.com/FIrmansyxh/IELTS-Learning-Platform/tree/main/specifications" target="_blank" rel="noopener noreferrer">View 25 sample specs ↗</a></div>
+          </li>
+          <li class="process-stage fade-up">
+            <div class="process-node"><span>03</span></div>
+            <div class="process-content"><span class="how-step">Execution</span><h3 class="how-title">Deliver with the team</h3>
+              <p class="how-desc">Prioritize by effort and urgency, plan sprints, resolve blockers, and align development, design, and QA.</p>
+              <div class="process-output"><span>OUTPUT</span> Prioritized backlog, Releases</div></div>
+          </li>
+          <li class="process-stage fade-up">
+            <div class="process-node"><span>04</span></div>
+            <div class="process-content"><span class="how-step">Launch &amp; learning</span><h3 class="how-title">Validate, launch, improve</h3>
+              <p class="how-desc">Coordinate UAT and go-live, monitor outcomes, and support teams in adopting AI tools.</p>
+              <div class="process-output"><span>OUTPUT</span> UAT sign-off, Insights</div>
+              <a class="how-link" href="projects/ai-learning-tracker.html">See AI Adoption Tracker ↗</a></div>
+          </li>
+        </ol>
+        <div class="process-loop fade-up"><span aria-hidden="true">↺</span> LEARN &amp; ITERATE</div>
       </div>
     </section>
 
@@ -555,11 +534,32 @@
           </div>
         </div>
 
+        <div class="education-section-heading fade-up">
+          <div><span class="education-kicker">EDUCATION &amp; DEVELOPMENT</span><h3>Academic foundation</h3></div>
+          <p>The university degree and intensive program behind my product and technology foundation.</p>
+        </div>
+        <div class="credentials-education-grid">
+          <article class="credentials-education-item fade-up">
+            <div class="credentials-education-top"><span>UNDERGRADUATE DEGREE, S1</span><span>2020 — 2024</span></div>
+            <div class="credentials-education-main">
+              <div><h4>Telkom University<br />Surabaya</h4><p class="credentials-education-program">Bachelor of Information Technology</p><p class="credentials-education-note">Software Engineering, System Analysis &amp; Design, Database Management, Project Management</p></div>
+              <div class="credentials-education-score"><span>FINAL GPA</span><strong>3.62<small> / 4.00</small></strong><span>CUM LAUDE</span></div>
+            </div>
+          </article>
+          <article class="credentials-education-item fade-up">
+            <div class="credentials-education-top"><span>CAREER DEVELOPMENT PROGRAM</span><span>2023, BATCH 1</span></div>
+            <div class="credentials-education-main">
+              <div><h4>Bangkit Academy</h4><p class="credentials-education-program">Cloud Computing Learning Path</p><p class="credentials-education-note">Top 50 Pitch Your Capstone, Top 68 Product-Based Capstone</p></div>
+              <div class="credentials-education-score"><span>FINAL SCORE</span><strong>94.35<small> / 100</small></strong><span>WITH DISTINCTION</span></div>
+            </div>
+          </article>
+        </div>
+
         <div class="cred-subhead fade-up">Honors &amp; Highlights</div>
         <div class="honors-grid">
           <div class="honor-card fade-up">
             <div class="honor-val">94.35 / 100</div>
-            <div class="honor-title">Graduate with Distinction · Cloud Computing</div>
+            <div class="honor-title">Graduate with Distinction, Cloud Computing</div>
             <div class="honor-org">Bangkit Academy 2023</div>
           </div>
           <div class="honor-card fade-up">
@@ -574,7 +574,7 @@
           </div>
           <div class="honor-card fade-up">
             <div class="honor-val">3.62 / 4.00</div>
-            <div class="honor-title">Bachelor of IT · Cum Laude</div>
+            <div class="honor-title">Bachelor of IT, Cum Laude</div>
             <div class="honor-org">Telkom University Surabaya</div>
           </div>
           <div class="honor-card fade-up">
@@ -590,19 +590,19 @@
             <div class="cred-year">Apr — May 2026</div>
             <div class="cred-title">LLM-Based Tools &amp; Gemini API Integration for Data Scientists</div>
             <div class="cred-org">Hacktiv8 Indonesia — Maju Bareng AI Program</div>
-            <div class="cred-detail">10 Hours · Supported by Google.org &amp; ADB</div>
+            <div class="cred-detail">10 Hours, Supported by Google.org &amp; ADB</div>
           </div>
           <div class="cred-card fade-up">
             <div class="cred-year">Feb 2025</div>
             <div class="cred-title">Pengantar Manajemen Proyek (Introduction to Project Management)</div>
             <div class="cred-org">IBM via Coursera</div>
-            <div class="cred-detail">Score: 88% · 6 Courses</div>
+            <div class="cred-detail">Score: 88%, 6 Courses</div>
           </div>
           <div class="cred-card fade-up">
             <div class="cred-year">Jan 2025</div>
             <div class="cred-title">Google Project Management Professional Certificate</div>
             <div class="cred-org">Google via Coursera</div>
-            <div class="cred-detail">6 Courses · Agile &amp; Traditional PM</div>
+            <div class="cred-detail">6 Courses, Agile &amp; Traditional PM</div>
           </div>
           <div class="cred-card fade-up">
             <div class="cred-year">Oct — Dec 2023</div>
@@ -614,7 +614,7 @@
             <div class="cred-year">Jun — Jul 2023</div>
             <div class="cred-title">Cloud Automation with Ansible</div>
             <div class="cred-org">Fresh Graduate Academy</div>
-            <div class="cred-detail">Ansible Playbooks · Deployment Automation</div>
+            <div class="cred-detail">Ansible Playbooks, Deployment Automation</div>
           </div>
           <div class="cred-card fade-up">
             <div class="cred-year">Apr 2023</div>
@@ -624,21 +624,7 @@
           </div>
         </div>
 
-        <div class="cred-subhead spaced fade-up">Education</div>
-        <div class="edu-grid">
-          <div class="cred-card fade-up">
-            <div class="cred-year">Sep 2020 — Oct 2024</div>
-            <div class="cred-title">Bachelor of Information Technology, Cum Laude</div>
-            <div class="cred-org">Telkom University Surabaya</div>
-            <div class="cred-detail">GPA: 3.62 / 4.00 · Software Engineering, System Analysis &amp; Design, Database Management, Project Management</div>
-          </div>
-          <div class="cred-card fade-up">
-            <div class="cred-year">Feb 2023 — Jul 2023</div>
-            <div class="cred-title">Cloud Computing Learning Path</div>
-            <div class="cred-org">Bangkit Academy 2023 Batch 1</div>
-            <div class="cred-detail">Graduate with Distinction · 94.35/100 · Top 50 Pitch Your Capstone · Top 68 Product-Based Capstone</div>
-          </div>
-        </div>
+
       </div>
     </section>
 
@@ -707,17 +693,19 @@
           about turning complex requirements into shipped digital products.
         </p>
 
+        <div class="contact-intent fade-up">
+          <label for="contactIntent">What would you like to discuss?</label>
+          <select id="contactIntent">
+            <option value="general">General inquiry</option>
+            <option value="recruitment">Recruitment opportunity</option>
+            <option value="collaboration">Project collaboration</option>
+          </select>
+          <p>Choose a topic. Click email or WhatsApp to copy the contact; hold for 1 second to open the app with a prepared message you can edit there.</p>
+        </div>
         <div class="contact-actions fade-up">
-          <a href="assets/CV-Muhammad-Firmansyah.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            View CV ↗
-          </a>
-          <a href="mailto:muhammadfirmansyah.works@gmail.com" class="contact-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-            </svg>
-            muhammadfirmansyah.works@gmail.com
-          </a>
-          <a href="https://wa.me/6282245564306" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <a href="assets/CV-Muhammad-Firmansyah.pdf" target="_blank" rel="noopener noreferrer" class="contact-link">View CV ↗</a>
+          <a href="mailto:muhammadfirmansyah.works@gmail.com" class="contact-link hold-confirm" id="contactEmail" aria-label="Click to copy email address, or hold for 1 second to open an email draft">muhammadfirmansyah.works@gmail.com</a>
+          <a id="contactWhatsApp" href="https://wa.me/6282245564306" class="contact-link hold-confirm" aria-label="Click to copy WhatsApp number, or hold for 1 second to open WhatsApp">
             <img src="assets/icons/whatsapp.svg" alt="" style="width:17px;height:17px;display:block" />
             WhatsApp (+62 822 4556 4306)
           </a>
@@ -734,6 +722,7 @@
             GitHub
           </a>
         </div>
+        <span class="contact-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
       </div>
     </section>
   </main>
@@ -743,7 +732,6 @@
     <div class="container">
       <div class="footer-inner">
         <a href="#hero" class="nav-brand">
-          <span class="brand-mark">MF</span>
           <span>Muhammad Firmansyah</span>
         </a>
 
@@ -759,7 +747,7 @@
           <a href="https://www.linkedin.com/in/muhammadfirmansyh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
 
-        <div class="footer-copy">© 2026 Muhammad Firmansyah · Pamekasan, Indonesia</div>
+        <div class="footer-copy">© 2026 Muhammad Firmansyah, Pamekasan, Indonesia</div>
       </div>
     </div>
   </footer>
@@ -778,9 +766,9 @@
     </figure>
   </div>
 
-  <script src="js/projects-data.js"></script>
+  <script src="js/projects-data.js?v=projects13-cleanup-20261217"></script>
   <script src="js/common.js"></script>
-  <script src="js/home.js"></script>
+  <script src="js/home.js?v=hero-video-v2"></script>
 </body>
 
 </html>
