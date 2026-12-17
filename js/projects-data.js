@@ -28,7 +28,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
     nda: null,
     overview: [
-      'Self-initiated end-to-end build as System Analyst & Prompter to sharpen AI-assisted, spec-driven product delivery. Built as a Bahasa Indonesia English-learning platform from A1 to C1 featuring a 4-tier curriculum, gated progression, Skip Test placement, 7 interactive question types, and local AI Writing grading — doubling as a free personal IELTS preparation tool.'
+      'A self-initiated English-learning platform for Indonesian learners preparing for IELTS. I led the product analysis and AI-assisted build from a written specification, shaping a guided path from CEFR A1 foundations through C1-level practice. The experience combines structured lessons, interactive exercises, progress gates, and local writing feedback in one free, locally run product.'
+    ],
+    overviewPoints: [
+      'Four progressive learning tiers map the curriculum from CEFR A1 to C1, with gated advancement tied to learner progress.',
+      'A Skip Test placement flow lets returning learners start at a more suitable level instead of repeating earlier material.',
+      'Seven practice formats cover multiple choice, fill-in-the-blank, True/False/Not Given, matching, sentence ordering, writing, and speaking.',
+      'Local AI writing evaluation estimates an IELTS band and explains rubric feedback without relying on a paid external API.',
+      'A progress dashboard and mastery checkpoints help learners track their path through lessons and assessment stages.'
     ],
     challenge: [
       'Maintaining strict alignment between product requirements and AI-generated code across a multi-tier A1–C1 curriculum, deterministic gated progression rules, 7 distinct exercise formats, and local AI Writing evaluation without relying on paid external APIs.'

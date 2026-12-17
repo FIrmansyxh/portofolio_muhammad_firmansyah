@@ -54,6 +54,15 @@
     return `<p${isPlaceholder ? ' class="placeholder-note"' : ''}>${esc(txt)}</p>`;
   }).join('');
 
+  const renderOverview = project => `
+    ${renderParagraphs(project.overview || [])}
+    ${(project.overviewPoints || []).length ? `
+      <ul class="insight-list">
+        ${project.overviewPoints.map(point => `<li>${esc(point)}</li>`).join('')}
+      </ul>
+    ` : ''}
+  `;
+
   const projects = window.PORTFOLIO_PROJECTS || [];
   const params = new URLSearchParams(window.location.search);
   const reqId = params.get('id') || document.documentElement.dataset.projectId;
@@ -98,7 +107,9 @@
     </div>
   `).join('');
 
-  const galleryHtml = (project.gallery || []).filter(item => item.image).map((item, idx) => `
+  const coverPosStyle = project.coverPosition ? ` style="object-position: ${esc(project.coverPosition)}"` : '';
+
+  const galleryHtml = (project.gallery || []).filter(item => item.image && item.image !== project.cover).map((item, idx) => `
     <figure class="gallery-card">
       <div class="gallery-media">
         ${item.image
@@ -116,6 +127,18 @@
     </figure>
   `).join('');
 
+  const coverGalleryHtml = `
+    <figure class="case-visual gallery-main-preview">
+      <div class="cover-frame">
+        <img src="${esc(project.cover)}" alt="${esc(project.coverAlt || project.title)}"${coverPosStyle} data-lb-title="${esc(project.title)}" decoding="async" />
+        <span class="cover-zoom-hint">⤢ Click to inspect</span>
+      </div>
+      ${project.coverNotes ? `<figcaption class="workflow-notes"><ol>
+        ${project.coverNotes.map(note => `<li>${esc(note)}</li>`).join('')}
+      </ol></figcaption>` : ''}
+    </figure>
+  `;
+
   const otherProjects = [];
   for (let offset = 1; offset <= 3 && offset < projects.length; offset++) {
     otherProjects.push(projects[(currentIndex + offset) % projects.length]);
@@ -130,8 +153,6 @@
       </div>
     </a>
   `).join('');
-
-  const coverPosStyle = project.coverPosition ? ` style="object-position: ${esc(project.coverPosition)}"` : '';
 
   root.innerHTML = `
     <section class="case-hero">
@@ -158,43 +179,27 @@
               <div class="case-actions">${actionHtml}</div>
             </div>
           </div>
-
-          <figure class="case-visual">
-            <div class="cover-frame">
-              <img src="${esc(project.cover)}" alt="${esc(project.coverAlt || project.title)}"${coverPosStyle} data-lb-title="${esc(project.title)}" decoding="async" />
-              <span class="cover-zoom-hint">⤢ Click to inspect</span>
-            </div>
-            ${project.coverNotes ? `<figcaption class="workflow-notes"><ol>
-              ${project.coverNotes.map(note => `<li>${esc(note)}</li>`).join('')}
-            </ol></figcaption>` : ''}
-          </figure>
         </div>
       </div>
     </section>
 
-    <section class="detail-band alt" id="overview">
+    <section class="detail-band alt insight-band" id="project-insights">
       <div class="container">
-        <div class="split-row">
-          <div class="split-label">OVERVIEW</div>
-          <div class="split-body">${renderParagraphs(project.overview || [])}</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="detail-band" id="challenge">
-      <div class="container">
-        <div class="split-row">
-          <div class="split-label">CHALLENGE</div>
-          <div class="split-body">${renderParagraphs(project.challenge || [])}</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="detail-band alt" id="result">
-      <div class="container">
-        <div class="split-row">
-          <div class="split-label">RESULT</div>
-          <div class="split-body">${renderParagraphs(project.result || [])}</div>
+        <div class="insight-grid">
+          <section class="insight-card insight-overview" id="overview">
+            <div class="split-label">OVERVIEW</div>
+            <div class="insight-content">${renderOverview(project)}</div>
+          </section>
+          <div class="insight-side">
+            <section class="insight-card" id="challenge">
+              <div class="split-label">CHALLENGE</div>
+              <div class="insight-content">${renderParagraphs(project.challenge || [])}</div>
+            </section>
+            <section class="insight-card" id="result">
+              <div class="split-label">RESULT</div>
+              <div class="insight-content">${renderParagraphs(project.result || [])}</div>
+            </section>
+          </div>
         </div>
       </div>
     </section>
@@ -217,14 +222,13 @@
       </div>
     </section>
 
-    ${galleryHtml ? `<section class="detail-band" id="gallery">
+    <section class="detail-band" id="gallery">
       <div class="container">
         <div class="band-eyebrow">GALLERY</div>
-        <div class="gallery-grid">${galleryHtml}</div>
+        ${coverGalleryHtml}
+        ${galleryHtml ? `<div class="gallery-grid">${galleryHtml}</div>` : ''}
       </div>
     </section>
-
-    ` : ''}
     <section class="detail-band alt" id="more-projects">
       <div class="container">
         <div class="band-eyebrow">MORE PROJECTS</div>
